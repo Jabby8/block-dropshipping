@@ -1,0 +1,147 @@
+! Title: Block Dropshipping - boutiques de dropshipping abusif francophones
+! Description: Boutiques trompeuses (souvent legales) : produits chinois / AliExpress revendus a prix gonfles,
+!              fausse origine francaise ou belge, retours exiges vers la Chine, publicite mensongere.
+!              Chaque domaine est appuye par des plaintes publiques (Trustpilot, signal-arnaques.com,
+!              associations de consommateurs). Constituee le 2026-12-12.
+! Expires: 1 day
+! Homepage: https://github.com/Jabby8/block-dropshipping
+! Version: 2026.12.12
+! Last modified: 2026-12-12
+!
+! Format : ||domaine^  (bloque le domaine et tous ses sous-domaines)
+! Pour debloquer un site : le retirer d'ici, ou @@||domaine^ dans les regles personnalisees AdGuard.
+
+! ================================================================
+!  GADGETS TECH / SANTE (cible typique des pubs Facebook pour seniors)
+! ================================================================
+! Gadgets "incroyables", retour impose en Chine, faux lecteur de glycemie (Trustpilot)
+||botma.fr^
+! Faux glucometre "non invasif" (dispositif non approuve), non livre, pub FB/IG (Trustpilot)
+||essentell.com^
+! Traceurs GPS / gadgets chinois, publicite mensongere, non livres (Trustpilot)
+||comfexia.com^
+! Produit chinois presente comme initiative francaise (Trustpilot)
+||coregum.co^
+! Produit chinois, faux avis, retour 35-40 EUR (Trustpilot)
+||elyo-move.com^
+! Utilise une marque connue pour vendre un produit chinois (Trustpilot)
+||theeverly.fr^
+! Anti-ronflement : silicone a 2 EUR sur AliExpress, pub mensongere (Trustpilot)
+||somnilab.fr^
+! Produit "francais" venant de Chine, non livre (Trustpilot)
+||manobrush.com^
+! Presente "made in France", fabrique en Chine (Trustpilot)
+||earo-france.com^
+! Confusion avec la marque THERMOS, produits chinois (Trustpilot)
+||thermos-expert.com^
+! Appareils auditifs, retour en Chine, remboursement 30 % (Trustpilot)
+||betterhearing.com^
+! Ecouteurs chinois, site presente comme francais, retour en Chine (Trustpilot)
+||auralu.co.uk^
+! Ecouteurs promus par influenceurs, non livres (Trustpilot)
+||sound-up.com^
+! "Origine francaise", produits chinois via Hong Kong (Trustpilot)
+||pro-physio.fr^
+
+! ================================================================
+!  MAISON / JARDIN / "CONCOURS LEPINE"
+! ================================================================
+! Societe a Hong Kong, faux "concours Lepine", produits non conformes (Trustpilot)
+||maisonculte.com^
+! "Ventilateur revolutionnaire", pub concours Lepine, change regulierement de nom (Trustpilot)
+||douxjardin.com^
+! Faux "concours Lepine", produit chinois (Trustpilot)
+||porteparis.com^
+! Couteaux "japonais" de Chine, retour a Hong Kong (Trustpilot)
+||maisonyamato.com^
+! "Entreprise francaise" basee a Hong Kong, voiles d'ombrage (Trustpilot)
+||ombre-france.com^
+! Papier peint "francais", dropshipping chinois signale depuis 2021 (Shopify Community, signal-arnaques)
+||le-papier-peint-francais.com^
+||papier-peint-francais.com^
+! Prix faussement soldes, articles AliExpress (grand-deballage.fr)
+||karma-yoga-shop.com^
+! Articles chinois, retour en Chine (Trustpilot)
+||homecomfortstore.com^
+
+! ================================================================
+!  CHAUSSURES "ORTHOPEDIQUES" (tres cible chez les seniors)
+! ================================================================
+! Pantoufles/sandales "orthopediques" a 5 EUR, retour en Chine (Trustpilot)
+||lorthopedique.com^
+! Chaussures plastique, retour obligatoire en Chine 35 EUR (Trustpilot)
+||cripes.fr^
+! Retour en Chine a nos frais, pas de SAV (Trustpilot)
+||boutique-orthopedique.com^
+! Se dit anglaise, retour en Chine (Trustpilot, signal-arnaques)
+||orthopedio.fr^
+! Se presente comme francais, retour Chine 35 EUR (Trustpilot)
+||chaussure-ideale.fr^
+! Score de confiance tres faible, retours Chine/USA (Scamdoc)
+||orthopeca.com^
+! Cite avec les precedents dans les avis, signalements depuis 2020 (signal-arnaques, Trustpilot)
+||mondoshopping.fr^
+! Chaussures "orthopediques" et vetements, retour en Chine (Trustpilot)
+||site-vetements.com^
+
+! ================================================================
+!  MODE / ACCESSOIRES / DIVERS
+! ================================================================
+! Expedie de Hong Kong, casquettes a 5 EUR vendues 35 EUR (Trustpilot)
+||lamaisonduchapeau.com^
+! "Local" mais expedie de Hong Kong (Trustpilot)
+||francis-laurent.com^
+! Dropshipping base en Chine, adresse NL fausse (Trustpilot)
+||julie.com^
+! Site .be, tout vient de Chine, retours en Chine (Trustpilot)
+||maison-vanora.be^
+! Livre depuis la Chine, retour en Chine (Trustpilot)
+||timmermans-mode.nl^
+! Produits Temu revendus plus cher (Trustpilot)
+||namasty.fr^
+! Signale sur signal-arnaques (24 commentaires)
+||celyssia.com^
+! Site .fr, expedie de Chine, facture depuis Hong Kong (signal-arnaques)
+||armandetfils.fr^
+! "Francaise" mais hongkongaise (Trustpilot)
+||handpan-france.com^
+! Faux artisanat, photos IA (signal-arnaques)
+||viviannebook.shop^
+! Societe a Hong Kong presentee comme francaise (signal-arnaques)
+||globefeu.fr^
+! Jouets chinois sans mention du dropshipping (signal-arnaques)
+||jeux-methode-montessori.fr^
+! Prix trompeur, emails ignores (signal-arnaques)
+||la-console-retro.fr^
+! Contrefacon presentee comme authentique (signal-arnaques)
+||londonshopfr.com^
+! Pub "promo" vers chaussures/vetements, sans mentions legales (signal-arnaques)
+||menermode.com^
+! Faux engagements ethiques, faux score Trustpilot (signal-arnaques)
+||thebeigejewels.com^
+! Meme exploitant sous plusieurs noms (signal-arnaques)
+||justcleann.fr^
+||vintageoffparis.com^
+||stepcosy.fr^
+! Prelevement en Chine, non livre (Trustpilot)
+||chimiqueboutique.com^
+
+! ================================================================
+!  ARNAQUES PURES (paye, jamais livre)
+! ================================================================
+||flashkway.fr^
+||elec-paradise.com^
+||toolmkt.site^
+
+! ================================================================
+!  PAYS-BAS / BELGIQUE NEERLANDOPHONE (enquete Consumentenbond 2025)
+! ================================================================
+! Retours vers la Chine (27 EUR), societe a Dubai
+||prime-amsterdam.com^
+||mirabellashopping.nl^
+! Chaussures "cuir" en simili, meme modele moins cher sur AliExpress
+||deqalli.nl^
+! Notes 5 etoiles non sourcees
+||madegents.com^
+||loisamsterdam.com^
+||zenido.nl^
