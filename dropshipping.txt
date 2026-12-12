@@ -5,7 +5,7 @@
 !              associations de consommateurs). Constituee le 2026-12-12.
 ! Expires: 1 day
 ! Homepage: https://github.com/Jabby8/block-dropshipping
-! Version: 2026.12.12
+! Version: 2026.12.12.2
 ! Last modified: 2026-12-12
 !
 ! Format : ||domaine^  (bloque le domaine et tous ses sous-domaines)
@@ -42,6 +42,8 @@
 ||sound-up.com^
 ! "Origine francaise", produits chinois via Hong Kong (Trustpilot)
 ||pro-physio.fr^
+! Batteries "entrepot en France", societe a Hong Kong, capacites gonflees (signal-arnaques, avis d'expert)
+||laptopbatterie.fr^
 
 ! ================================================================
 !  MAISON / JARDIN / "CONCOURS LEPINE"
@@ -63,6 +65,10 @@
 ||karma-yoga-shop.com^
 ! Articles chinois, retour en Chine (Trustpilot)
 ||homecomfortstore.com^
+! Articles medievaux "francais", dropshipping chinois, memes produits moitie prix sur Temu (Trustpilot)
+||blogmedieval.fr^
+! Revente de commandes Temu/AliExpress a 3x le prix (Trustpilot)
+||laboutiqueducollectionneur.fr^
 
 ! ================================================================
 !  CHAUSSURES "ORTHOPEDIQUES" (tres cible chez les seniors)
@@ -91,7 +97,7 @@
 ||lamaisonduchapeau.com^
 ! "Local" mais expedie de Hong Kong (Trustpilot)
 ||francis-laurent.com^
-! Dropshipping base en Chine, adresse NL fausse (Trustpilot)
+! Vetements "francais" (Lyon) fabriques en Chine, retour vers Jinhua (Chine) 59-69 EUR (Trustpilot, 1.1/5, 388 avis)
 ||julie.com^
 ! Site .be, tout vient de Chine, retours en Chine (Trustpilot)
 ||maison-vanora.be^
@@ -125,6 +131,16 @@
 ||stepcosy.fr^
 ! Prelevement en Chine, non livre (Trustpilot)
 ||chimiqueboutique.com^
+! "Boutique parisienne" inexistante, made in China, retour en Chine a 39 EUR (Trustpilot, 100 % 1 etoile)
+||ardanparis.com^
+! Dropshipping depuis la Chine, prix gonfles, objets a 1 EUR sur Temu (Trustpilot, 1.8/5)
+||boutique-kpop.fr^
+! Bijoux expedies de Chine, 2-3x plus chers qu'AliExpress/Temu (Trustpilot)
+||enjewl.fr^
+! Facade francaise (Bordeaux), societe a Hong Kong, non livre (signal-arnaques)
+||daloureux.com^
+! Site francais, editeur JT Commerce Limited a Hong Kong (signal-arnaques, flash 4/12/2026)
+||dubois-boutique.com^
 
 ! ================================================================
 !  ARNAQUES PURES (paye, jamais livre)
@@ -132,6 +148,8 @@
 ||flashkway.fr^
 ||elec-paradise.com^
 ||toolmkt.site^
+! Societe a Hong Kong, sans SIREN, encaisse sans livrer (signal-arnaques, avis d'expert)
+||whdmsr.com^
 
 ! ================================================================
 !  PAYS-BAS / BELGIQUE NEERLANDOPHONE (enquete Consumentenbond 2025)
@@ -145,3 +163,24 @@
 ||madegents.com^
 ||loisamsterdam.com^
 ||zenido.nl^
+! Faux magasin belge (Namur) / francais (La Mure), produits de Chine, exploitant neerlandais
+! -> liste des sites suspects du SPF Economie (Belgique), octobre 2025
+||margaux-atelier.be^
+||margaux-atelier.fr^
+! Exemple de dropshipping cite par Test-Achats (pub Instagram, 2024)
+||balova.nl^
+! Colis de Chine, retours vers la Chine aux frais de l'acheteur (Trustpilot, 1.3/5)
+||jurkjesboetiek.nl^
+
+! ================================================================
+!  SUISSE (fausses boutiques "suisses", plainte penale des autorites suisses, Blick 07/2025)
+! ================================================================
+! Produits de Chine, sans mentions legales, faux rabais / faux avis / fausse reference suisse
+||aureliusmode.ch^
+||ayvista.ch^
+||bergmode.ch^
+||divenza.ch^
+||elegantum.ch^
+||finisio.ch^
+||schneider-mode.ch^
+||swisslagerverkauf.ch^
