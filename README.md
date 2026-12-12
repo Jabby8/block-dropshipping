@@ -7,6 +7,10 @@ faux concours Lépine, faux avis…
 Chaque domaine est appuyé par des plaintes publiques (Trustpilot, signal-arnaques.com,
 associations de consommateurs). Voir les commentaires dans la liste.
 
+La liste reprend aussi les boutiques encore en ligne du tableau publié par la
+[Stiftung für Konsumentenschutz](https://www.konsumentenschutz.ch/online-ratgeber/dropshipping-die-stolpersteine-beim-onlinehandel-mit-billigware-aus-china/)
+(Suisse), resynchronisable avec `python scripts/import_konsumentenschutz.py`.
+
 ## Utilisation
 
 URL de la liste :

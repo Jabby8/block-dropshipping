@@ -42,6 +42,14 @@ avis tous 5 étoiles, même exploitant sous plusieurs noms.
 En cas de doute → ne pas ajouter, ou noter le domaine dans `candidats.md` pour vérification.
 Si un site est signalé à tort → le retirer rapidement.
 
+## Sources « listes officielles » (à resynchroniser régulièrement)
+- **Konsumentenschutz (CH)** : tableau d'environ 1 700 boutiques problématiques, dont environ 400 encore en ligne.
+  La section correspondante de `dropshipping.txt` est **générée** par
+  `python scripts/import_konsumentenschutz.py` (seulement les sites « online »). Ne pas l'éditer à la main ;
+  pour un faux positif, l'ajouter à `EXCLUDE` dans le script.
+- **SPF Économie (BE)** : liste des sites suspects (captcha, à lire à la main).
+- **Verbraucherzentrale (DE)** : warnung.fakeshop-finder.de (pistes pour les boutiques DE/CH).
+
 ## Méthode de recherche de nouveaux sites
 - Recherches type : « avis [site] retour Chine », « dropshipping arnaque avis », « concours Lépine
   arnaque », « chaussures orthopédiques retour Chine », « site français Hong Kong avis ».
