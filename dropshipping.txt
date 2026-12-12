@@ -5,7 +5,7 @@
 !              associations de consommateurs). Constituee le 2026-12-12.
 ! Expires: 1 day
 ! Homepage: https://github.com/Jabby8/block-dropshipping
-! Version: 2026.12.12.3
+! Version: 2026.12.12.4
 ! Last modified: 2026-12-12
 !
 ! Format : ||domaine^  (bloque le domaine et tous ses sous-domaines)
@@ -87,7 +87,7 @@
 ||orthopeca.com^
 ! Cite avec les precedents dans les avis, signalements depuis 2020 (signal-arnaques, Trustpilot)
 ||mondoshopping.fr^
-! Chaussures "orthopediques" et vetements, retour en Chine (Trustpilot)
+! Chaussures "orthopediques" et vetements, retour en Chine (Trustpilot) - reseau CPM Consulting
 ||site-vetements.com^
 
 ! ================================================================
@@ -191,6 +191,35 @@
 ! Shopify generaliste DE/FR/IT/GR, aucune societe ni adresse, "Lager in Hong Kong",
 ! rabais ~38 % sur tout le catalogue, ScamAdviser "Trust Score 0" (constat direct 12/2026)
 ||budget-hype.com^
+! Faux magasin "deco" : ~2 000 produits sans rapport caches (jouets, sport, electronique),
+! "-50 %" sur 100 % du catalogue, Loox/Trustoo. Clone exact de noreliadecor.com (constat 12/2026)
+||ellesedecor.com^
+! Meme catalogue que ellesedecor.com ; ex-"Bristey" renomme selon les avis (Trustpilot)
+||noreliadecor.com^
+! Ancien nom de Norelia Decor (Trustpilot 2.1/5, remboursements partiels)
+||bristey.com^
+! "Design scandinave" NL : ~2 000 produits divers, expedie depuis la Chine (sa propre page livraison),
+! retour en Chine ou remboursement 50 % (Trustpilot)
+||sansoti.com^
+! Site .fr, societe "Roosendaal (NL)" a une adresse de boite postale, ~3 000 produits,
+! "expediees depuis la Chine" (sa page livraison), Trustpilot 1.5/5 (259 avis), FranceVerif "douteux"
+||sarando.fr^
+! Nom "francais", editeur Golo Group Limited (Hong Kong), expedie de Chine, retours a Shenzhen,
+! "-49 %" sur tout le catalogue (mentions legales + Trustpilot)
+||maison-chevrier.fr^
+! Meme exploitant (Golo Group Limited), facade londonienne, entrepot Shenzhen
+||aliceandmae-london.com^
+
+! ================================================================
+!  RESEAU CPM CONSULTING FZ LLC (Ras Al Khaimah, Emirats) - ex raton-malin
+! ================================================================
+! Ventes flash, retours vers la Chine, frais d'assurance ajoutes, signale depuis 2020
+! (signal-arnaques, forum Que Choisir). Memes mentions legales sur tous ces sites.
+||flashventes.com^
+||flash-discount.com^
+||beaute-produit.com^
+||bijoux-femmes.com^
+||vetement-femmes.com^
 
 ! ================================================================
 !  LISTE KONSUMENTENSCHUTZ (Suisse) - boutiques encore en ligne

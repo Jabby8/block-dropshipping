@@ -56,6 +56,18 @@ Si un site est signalé à tort → le retirer rapidement.
 - Parcourir signal-arnaques.com, Trustpilot (catégories boutiques, avis 1 étoile), forums
   (60 Millions, Que Choisir, Reddit r/france, r/belgium), articles de presse.
 - Chercher les sites « frères » : même exploitant, même mentions légales, même adresse de retour.
+  Rechercher le nom de la société des mentions légales entre guillemets (ex. « CPM Consulting FZ LLC »,
+  « Golo Group Limited ») : ça sort souvent tout le réseau.
+
+## Inspection rapide d'une boutique Shopify (très efficace)
+- `https://site/products.json?limit=250&page=N` donne **tout le catalogue, y compris les produits cachés** :
+  nombre de produits (1 000 à 3 000 articles sans rapport = boutique fourre-tout), `product_type`
+  incohérents avec la vitrine, `compare_at_price` (faux prix barré sur 100 % du catalogue = faux rabais),
+  `created_at` (boutique créée il y a quelques semaines).
+- `/policies/legal-notice`, `/policies/terms-of-service`, `/policies/shipping-policy`, `/policies/refund-policy` :
+  société réelle, pays, « expédié depuis la Chine », adresse de retour.
+- Deux boutiques au catalogue identique (mêmes titres, mêmes prix) = même exploitant, clones.
+- Applis d'avis (Loox, Trustoo, Judge.me…) : servent souvent à importer de faux avis AliExpress.
 
 ## Dépôt
 - GitHub : https://github.com/Jabby8/block-dropshipping
